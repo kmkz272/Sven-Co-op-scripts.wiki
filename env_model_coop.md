@@ -1,4 +1,3 @@
-# env_model_coop
 - Author: kmkz (e-mail: al_basualdo@hotmail.com )
 - Description: Similar to env_model of SOHL engine. Useful to display models, activate its animations, and to replace item_generic, monster_furniture, cyclers and "dead monsters" entities.
 
