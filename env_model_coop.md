@@ -23,7 +23,7 @@
 - "Behaviour when off" same as above for the off sequence.
 
 -----
-``flags``
+``spawnflags``
 - 1: "Initially off" By default the on sequence will be played. Now the off sequence will be activated.
 - 2: "Drop to floor" By default this float in the air. Now this will drop to the floor. 
 - 4: "Solid" The entity is not solid by default. With this flags set it will be solid. 
