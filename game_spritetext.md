@@ -3,13 +3,13 @@
 
 ### Files needed
 
-scripts/maps/kmkz/extra_languages.as
-scripts/maps/kmkz/game_spritetext.as
-scripts/maps/kmkz/game_spritetext_button.as
-scripts/maps/kmkz/string_escape_sequences.as
-sprites/gst/extra.spr
-sprites/gst/spritefont1.spr
-sprites/gst/spritefont2.spr (optional)
+- scripts/maps/kmkz/extra_languages.as
+- scripts/maps/kmkz/game_spritetext.as
+- scripts/maps/kmkz/game_spritetext_button.as
+- scripts/maps/kmkz/string_escape_sequences.as
+- sprites/gst/extra.spr
+- sprites/gst/spritefont1.spr
+- sprites/gst/spritefont2.spr (optional)
 
 ### Keys
 
