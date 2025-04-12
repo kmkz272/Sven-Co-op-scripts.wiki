@@ -7,7 +7,6 @@
 - scripts/maps/kmkz/game_spritetext.as
 - scripts/maps/kmkz/game_spritetext_button.as
 - scripts/maps/kmkz/string_escape_sequences.as
-- sprites/gst/extra.spr
 - sprites/gst/spritefont1.spr
 - sprites/gst/spritefont2.spr (optional)
 
@@ -60,6 +59,9 @@
 When "text with options" interaction mode is used you can set the targets of the options displayed
 with optiontarget 1 to 4. "trigger button mode" only uses optiontarget1. The text of the options
 is set by optionmessage 1 to 4 for "text with options" and optionmessage1 for "trigger button mode"
+You can move the option button position with optionpositionoffset. This Expects a X,Y vector 11,13 
+is an example value this will move 11 units in the X Axis and 13 units in the Y axis. The units are
+measured in the letter position. 
 
 ``optiontarget1`` 
 - "Option1 target"
@@ -71,7 +73,9 @@ is set by optionmessage 1 to 4 for "text with options" and optionmessage1 for "t
 - "Option3 target" 
 
 ``optiontarget4`` 
-- "Option4 target" 
+- "Option4 target"
+
+... (Up to 16)
 
 ``optionmessage1`` 
 - "Option1 text"
@@ -85,8 +89,35 @@ is set by optionmessage 1 to 4 for "text with options" and optionmessage1 for "t
 ``optionmessage4`` 
 - "Option4 text"
 
+... (Up to 16)
+
+``optionpositionoffset1`` 
+- "Option1 text"
+
+``optionpositionoffset2`` 
+- "Option2 text"
+
+``optionpositionoffset3`` 
+- "Option3 text"
+
+``optionpositionoffset4`` 
+- "Option4 text"
+
+... (Up to 16)
+
+``noise``
+- Entity to fire when holdtime ends.
+
+``weapons``
+-"text alingment: by default the text will be aligned to the center of the entity origin, but you can change the alignment.
+- 0 : "center"
+- 1 : "top left"
+- 2 : "bottom left"
+- 3 : "top right"
+- 4 : "bottom right"
+
 --------------------------------------
-Escape sequences available in messages:
+Escape sequences available in keys:
 I wanted to use the backwards slash but it leaded to problems D:
 - /n: break a line. 
 - /t: using /t(entity name)/(key)/ you can add an entity keyvalue into the text. Supports !activator and !caller.
