@@ -109,7 +109,7 @@ measured in the letter position.
 - Entity to fire when holdtime ends.
 
 ``weapons``
--"text alingment: by default the text will be aligned to the center of the entity origin, but you can change the alignment.
+-"text alingment: by default the text will be aligned to the center of the entity origin, you can change the alignment with the following values:
 - 0 : "center"
 - 1 : "top left"
 - 2 : "bottom left"
